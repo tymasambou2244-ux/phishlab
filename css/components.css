@@ -1,0 +1,32 @@
+.topbar {
+  width: min(1120px, calc(100% - 32px));
+  min-height: 76px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid rgba(165, 195, 208, .16);
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--color-text); text-decoration: none; font-weight: 800; }
+.brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; background: var(--color-accent); color: #092218; }
+.icon-button, .button {
+  min-height: 44px; border: 0; border-radius: var(--radius-sm);
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  text-decoration: none; font-weight: 750;
+  transition: transform .15s ease, background .15s ease;
+}
+.icon-button { width: 44px; background: transparent; color: var(--color-text); }
+.icon-button:hover { background: var(--color-surface); }
+.button { padding: 12px 18px; background: var(--color-surface); color: var(--color-text); }
+.button:hover { transform: translateY(-2px); background: var(--color-surface-2); }
+.button:active { transform: translateY(0); }
+.button-primary { background: var(--color-accent); color: #092218; }
+.button-primary:hover { background: #82f8d9; }
+.button-ghost { background: transparent; border: 1px solid rgba(165, 195, 208, .28); }
+.card { background: var(--color-surface); border: 1px solid rgba(165, 195, 208, .14); border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+.pill { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 5px 10px; border-radius: 999px; background: var(--color-surface-2); color: var(--color-muted); font-size: .85rem; }
+.progress { height: 10px; border-radius: 999px; overflow: hidden; background: rgba(165, 195, 208, .18); }
+.progress > span { display: block; height: 100%; width: 0; background: var(--color-accent); transition: width .25s ease; }
+.grid { display: grid; gap: 16px; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.muted { color: var(--color-muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.nav-actions { display: flex; gap: 6px; }
+@media (max-width: 720px) { .grid-3 { grid-template-columns: 1fr; } }
